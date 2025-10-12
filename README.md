@@ -63,26 +63,28 @@ Update your credentials in the configuration file (e.g., common/config.php).
 4. **Run the project locally**
 Place the project folder in your server’s root directory (htdocs for XAMPP, www for WAMP)
 and open in your browser:
+
 http://localhost/project_1-php-
 
 6. **Usage**
 
-  1. Register a new user via the Sign Up page
+  * Register a new user via the Sign Up page
 
-  2. Log in using valid credentials
+  * Log in using valid credentials
 
-  3. Access protected pages and session-aware navigation
+  * Access protected pages and session-aware navigation
 
-  4. Log out to end the session
+  * Log out to end the session
+  * 
 6. **Security Practices**
 
-  1. Passwords are hashed using password_hash()
+  * Passwords are hashed using password_hash()
 
-  2. Inputs are validated and sanitized
+  * Inputs are validated and sanitized
 
-  3. Prepared statements prevent SQL injection
+  * Prepared statements prevent SQL injection
 
-  4. Sessions are properly managed and terminated upon logout
+  * Sessions are properly managed and terminated upon logout
 
 
 
