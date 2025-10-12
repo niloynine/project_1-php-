@@ -26,10 +26,15 @@ It focuses on clarity, maintainability, and proper session handling while keepin
 
 ## Project Structure
 project_1-php-
+
 ├── client/ # Frontend pages (forms, views)
+
 ├── common/ # Shared utilities (database, config, functions)
+
 ├── public/ # Assets (CSS, JS, images)
+
 ├── server/ # Backend logic (authentication, session control)
+
 └── index.php # Home page / entry point
 
 ---
@@ -40,6 +45,7 @@ project_1-php-
    ```bash
    git clone https://github.com/niloynine/project_1-php-.git
    cd project_1-php-
+   
 2. **Set up the database**
 CREATE DATABASE project_1;
 USE project_1;
@@ -50,6 +56,7 @@ CREATE TABLE users (
     email VARCHAR(100) NOT NULL UNIQUE,
     password VARCHAR(255) NOT NULL
 );
+
 3. **Configure database connection**
 Update your credentials in the configuration file (e.g., common/config.php).
 
@@ -57,7 +64,8 @@ Update your credentials in the configuration file (e.g., common/config.php).
 Place the project folder in your server’s root directory (htdocs for XAMPP, www for WAMP)
 and open in your browser:
 http://localhost/project_1-php-
-5. **Usage**
+
+6. **Usage**
 
   1. Register a new user via the Sign Up page
 
