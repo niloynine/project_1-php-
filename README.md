@@ -25,6 +25,7 @@ It focuses on clarity, maintainability, and proper session handling while keepin
 ---
 
 ## Project Structure
+
 project_1-php-
 
 ├── client/ # Frontend pages (forms, views)
@@ -42,11 +43,13 @@ project_1-php-
 ## Installation
 
 1. **Clone the repository**
+   
    ```bash
    git clone https://github.com/niloynine/project_1-php-.git
    cd project_1-php-
    
-2. **Set up the database**
+3. **Set up the database**
+   
 CREATE DATABASE project_1;
 USE project_1;
 
@@ -58,15 +61,17 @@ CREATE TABLE users (
 );
 
 3. **Configure database connection**
+   
 Update your credentials in the configuration file (e.g., common/config.php).
 
-4. **Run the project locally**
+5. **Run the project locally**
+   
 Place the project folder in your server’s root directory (htdocs for XAMPP, www for WAMP)
 and open in your browser:
 
 http://localhost/project_1-php-
 
-6. **Usage**
+5. **Usage**
 
   * Register a new user via the Sign Up page
 
@@ -75,7 +80,7 @@ http://localhost/project_1-php-
   * Access protected pages and session-aware navigation
 
   * Log out to end the session
-  * 
+    
 6. **Security Practices**
 
   * Passwords are hashed using password_hash()
